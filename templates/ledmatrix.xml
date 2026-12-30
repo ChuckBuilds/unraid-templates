@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>LEDMatrix</Name>
+  <Repository>ghcr.io/chuckbuilds/ledmatrix:latest</Repository>
+  <Registry>https://github.com/ChuckBuilds/LEDMatrix/pkgs/container/ledmatrix</Registry>
+  <Network>bridge</Network>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/ChuckBuilds/LEDMatrix/issues</Support>
+  <Project>https://github.com/ChuckBuilds/LEDMatrix</Project>
+  <ReadMe>https://github.com/ChuckBuilds/LEDMatrix/blob/main/docs/DOCKER.md#unraid</ReadMe>
+  <Discord>https://discord.gg/RdrC37rEag</Discord>
+  <Overview>Sports scores, weather, stocks, music and more on LED panels. This runs the plugins and the web interface on your server and sends the picture over the network to a Raspberry Pi with LEDMatrix or an ESP32 with WLED. It can't drive panels itself, so you need one of those on your network. After installing, open the WebUI and enter its address on the Display tab.</Overview>
+  <Requires>HUB75 LED panels on your network, driven by a Raspberry Pi with LEDMatrix or an ESP32 with WLED.</Requires>
+  <Category>HomeAutomation Tools:Utilities</Category>
+  <ExtraSearchTerms>led matrix panel hub75 scoreboard sports ticker wled raspberry pi</ExtraSearchTerms>
+  <Beta>true</Beta>
+  <License>GPL-3.0-or-later</License>
+  <WebUI>http://[IP]:[PORT:5000]</WebUI>
+  <Icon>https://raw.githubusercontent.com/ChuckBuilds/unraid-templates/main/images/ledmatrix.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/ChuckBuilds/unraid-templates/main/images/ledmatrix-football.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/ChuckBuilds/unraid-templates/main/images/ledmatrix-weather.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/ChuckBuilds/unraid-templates/main/images/ledmatrix-hockey.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/ChuckBuilds/unraid-templates/main/images/ledmatrix-stocks.jpg</Screenshot>
+  <!-- LEDMatrix doesn't run as root. 99:100 is nobody:users, the owner of appdata. -->
+  <ExtraParams>--user=99:100 --stop-timeout=30</ExtraParams>
+  <Config Name="Web interface" Target="5000" Default="5000" Mode="tcp" Description="Port of the web interface. Change it if something else, such as Frigate, already uses 5000." Type="Port" Display="always" Required="true" Mask="false"/>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/ledmatrix" Mode="rw" Description="Settings, plugins and API keys." Type="Path" Display="always" Required="true" Mask="false"/>
+</Container>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>
+    Hi, I'm Chuck from ChuckBuilds. I make open source projects, such as LEDMatrix, and run Unraid at home. Here I share the ones that run well on it.
+  </Profile>
+  <Icon>https://raw.githubusercontent.com/ChuckBuilds/unraid-templates/main/images/chuckbuilds.png</Icon>
+  <WebPage>https://www.chuck-builds.com</WebPage>
+  <Discord>https://discord.gg/RdrC37rEag</Discord>
+</CommunityApplications>
