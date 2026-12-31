@@ -4,7 +4,7 @@ Templates for Community Applications, the Apps tab in [Unraid](https://unraid.ne
 
 | App | What it does | Status |
 | --- | --- | --- |
-| [LEDMatrix](https://github.com/ChuckBuilds/LEDMatrix) | Sports scores, weather, stocks, music and more on LED panels | Beta |
+| [LEDMatrix](https://github.com/ChuckBuilds/LEDMatrix) | Sports scores, weather, stocks, music and more on LED panels | Available |
 
 Problems with an app belong in that app's own repository; the template links to it.
 

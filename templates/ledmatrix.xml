@@ -14,7 +14,6 @@
   <Requires>HUB75 LED panels on your network, driven by a Raspberry Pi with LEDMatrix or an ESP32 with WLED.</Requires>
   <Category>HomeAutomation Tools:Utilities</Category>
   <ExtraSearchTerms>led matrix panel hub75 scoreboard sports ticker wled raspberry pi</ExtraSearchTerms>
-  <Beta>true</Beta>
   <License>GPL-3.0-or-later</License>
   <WebUI>http://[IP]:[PORT:5000]</WebUI>
   <Icon>https://raw.githubusercontent.com/ChuckBuilds/unraid-templates/main/images/ledmatrix.png</Icon>
